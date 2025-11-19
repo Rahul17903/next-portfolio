@@ -32,5 +32,9 @@
     "postcss": "latest",
     "sass": "^1.69.5",
     "tailwindcss": "latest"
-  }
+  },
+  "resolutions": {
+  "@babel/code-frame": "7.26.2"
 }
+}
+
